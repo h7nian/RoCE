@@ -32,9 +32,9 @@ Check the installation with synthetic data and all four baselines:
 Rscript scripts/real_data/run.R scripts/real_data/synthetic.R /path/to/output/smoke all
 ```
 
-For an analysis, follow the [custom-data guide](docs/REAL_DATA.md) for All of Us
-or your own dataset, or the [RHC reproduction guide](docs/RHC.md). These use
-explicit profiles rather than historical package defaults.
+For All of Us or your own dataset, see the [custom-data guide](docs/REAL_DATA.md).
+To reproduce the paper's applications, see the [Graduation Program](docs/GRADUATION.md)
+for the six-country analysis or [RHC](docs/RHC.md) for right heart catheterization.
 
 The main R API is `run_tate_crossfit()`. See `?run_tate_crossfit` and the
 [configuration template](scripts/real_data/custom.R) for the complete arguments.

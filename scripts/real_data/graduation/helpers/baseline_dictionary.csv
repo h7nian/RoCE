@@ -1,0 +1,53 @@
+variable,label,origin,women_module,explicitly_excluded
+asset_tot_value_bsl,Baseline: Total asset value (2014 USD PPP),household,False,False
+asset_prod_value_bsl,Baseline: Productive asset value (2014 USD PPP),household,False,False
+asset_hh_value_bsl,Baseline: Household asset value (2014 USD PPP),household,False,False
+asset_index_bsl,Baseline: Total asset index,household,False,False
+asset_prod_index_bsl,Baseline: Productive asset index,household,False,False
+asset_hh_index_bsl,Baseline: Household asset index,household,False,False
+iagri_month_bsl,Baseline: Household Income from Agriculture (2014 USD PPP),household,False,False
+ibusiness_month_bsl,Baseline: Household Income from self-operated microenterprise (2014 USD PPP),household,False,False
+ipaidlabor_month_bsl,Baseline: Household Income from Paid Labor (2014 USD PPP),household,False,False
+ranimals_month_bsl,Baseline: Monthly household revenue from livestock (2014 USD PPP),household,False,False
+ctotal_pcmonth_bsl,Baseline: Total monthly per capita consumption(2014 USD PPP),household,False,False
+cnonfood_pcmonth_bsl,Baseline: Monthly per capita non-food expenditures (2014 USD PPP),household,False,False
+cfood_pcmonth_bsl,Baseline: Monthly per capita food consumption (2014 USD PPP),household,False,False
+cdurable_pcmonth_bsl,Baseline: Monthly per capita durable good expenditures (2014 USD PPP),household,False,False
+index_foodsecurity_bsl,Baseline: Food Security Index,household,False,False
+fs_enoughfood_bsl,Baseline: Everyone in the household gets enough food everyday,household,False,False
+fs_adultskip_bsl,Baseline: No adults skip meals,household,False,False
+fs_wholeday_bsl,Baseline: No adults went the whole day without eating,household,False,False
+fs_childskip_bsl,Baseline: No children skipped meals,household,False,False
+fs_twomeals_bsl,Baseline: Everyone eats two meals everyday,household,False,False
+percep_econ_bsl,Baseline: Self-reported economic status (1-10 scale),household,False,False
+loan_totalamt_bsl,Baseline: Total amount borrowed in the last 12 months (2014 USD PPP),household,False,False
+loan_informalamt_bsl,Baseline: Amount borrowed from informal sources in last 12 months (2014 USD PPP),household,False,False
+loan_formalamt_bsl,Baseline: Amount borrowed from formal sources in last 12 months (2014 USD PPP),household,False,False
+sav_totalamt_bsl,Baseline: Total savings balance (2014 USD PPP),household,False,False
+sav_depositamt_bsl,"Baseline: Total amount deposited in savings accounts, last month (2014 USD PPP)",household,False,False
+hhsize_bsl,Baseline: Household Size,household,False,False
+chealth_pcmonth_bsl,Baseline: Monthly per capita health expenditures (2014 USD PPP),household,False,False
+adultmean_index_health_bsl,Baseline: General Health Index,adult_household_mean,False,False
+adultmean_ddays_nomiss_bsl,Baseline: Member did not miss work days in last month,adult_household_mean,False,True
+adultmean_dailyliving_score_bsl,Baseline: Activities of Daily Living Score,adult_household_mean,False,False
+adultmean_percep_health_bsl,Baseline: Perception of health status,adult_household_mean,False,False
+adultmean_index_mentalhealth_bsl,Baseline: Mental Health Index,adult_household_mean,False,False
+adultmean_percep_life_bsl,Baseline: Perception of quality of life,adult_household_mean,False,False
+adultmean_index_stress_bsl,Baseline: Index of lack of symtpoms of mental distress,adult_household_mean,False,False
+adultmean_dnoworry_bsl,Baseline: Member did not experience a period of worry in the last year,adult_household_mean,False,False
+adultmean_time_work_bsl,Baseline: Minutes spent on productive activities in past 24 hours,adult_household_mean,False,True
+adultmean_time_agri_bsl,Baseline: Minutes spent on agriculture in past 24 hours,adult_household_mean,False,False
+adultmean_time_animals_bsl,Baseline: Minutes spent on tending livestock in past 24 hours,adult_household_mean,False,False
+adultmean_time_business_bsl,Baseline: Minutes spent on own business in past 24 hours,adult_household_mean,False,False
+adultmean_time_paidlabor_bsl,Baseline: Minutes spent on paid labor in past 24 hours,adult_household_mean,False,False
+adultmean_index_political_bsl,Baseline: Index of political involvement,adult_household_mean,False,False
+adultmean_pol_vote_bsl,Baseline: Member voted in last election,adult_household_mean,False,False
+adultmean_pol_party_bsl,Baseline: Member is member of a political party,adult_household_mean,False,False
+adultmean_pol_leadermeet_bsl,Baseline: Individual attended local meeting,adult_household_mean,False,False
+adultmean_pol_leaderask_bsl,Baseline: Individual approached a leader at local meetings,adult_household_mean,False,False
+adultmean_index_women_bsl,Baseline: Index of woman's decision-making,adult_household_mean,True,True
+adultmean_dec_food_major_bsl,Baseline: Woman is main member who makes food spending decisions,adult_household_mean,True,True
+adultmean_dec_educ_major_bsl,Baseline: Woman is main member who makes education spending decisions,adult_household_mean,True,True
+adultmean_dec_health_major_bsl,Baseline: Woman is main member who makes health spending decisions,adult_household_mean,True,True
+adultmean_dec_himprov_major_bsl,Baseline: Woman is main member who makes home improvement spending decisions,adult_household_mean,True,True
+adultmean_dec_hmgmt_major_bsl,Baseline: Woman is main member who makes business/ag management spending decisio,adult_household_mean,True,True
